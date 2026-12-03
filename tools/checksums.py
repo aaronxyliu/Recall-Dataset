@@ -6,7 +6,7 @@ def files():
  for name in ['README.md','.gitignore','.gitattributes']:
   p=ROOT/name
   if p.is_file():yield p
- for folder in ['qualified-dataset','policies','provenance','tools']:
+ for folder in ['qualified-dataset','policies','provenance','tools','javascript-obfuscator-dataset','func-pair-dataset','source-matching-pair-dataset']:
   for base,dirs,names in os.walk(ROOT/folder,followlinks=False):
    dirs[:]=[d for d in dirs if d not in ['node_modules','__pycache__'] and not (pathlib.Path(base)/d).is_symlink()]
    for name in names:

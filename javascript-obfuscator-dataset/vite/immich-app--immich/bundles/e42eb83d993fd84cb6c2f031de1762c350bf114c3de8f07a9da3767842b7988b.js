@@ -1,0 +1,1 @@
+var e={};function t(_0x9ba3c5){e=_0x9ba3c5;}export{e as payload,t as set_payload};
